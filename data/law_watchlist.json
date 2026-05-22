@@ -1,0 +1,38 @@
+[
+  {
+    "id": "DE-BSIG-2021",
+    "name": "Gesetz ueber das BSI (BSIG)",
+    "shortdesc": "Zentrale Grundlage fuer Aufgaben des BSI und Anforderungen an Informationssicherheit.",
+    "category": "isms",
+    "categorylabel": "ISMS",
+    "relevance": "high",
+    "inkrafttreten": "28.05.2021",
+    "scope": "Informationssicherheit, Bundesverwaltung, KRITIS-nahe Anforderungen",
+    "source": "Gesetze im Internet",
+    "url": "https://www.gesetze-im-internet.de/bsig_2009/"
+  },
+  {
+    "id": "DE-DSGVO-2018",
+    "name": "Datenschutz-Grundverordnung (DSGVO)",
+    "shortdesc": "EU-Verordnung zum Schutz personenbezogener Daten.",
+    "category": "privacy",
+    "categorylabel": "Datenschutz",
+    "relevance": "high",
+    "inkrafttreten": "25.05.2018",
+    "scope": "Verarbeitung personenbezogener Daten",
+    "source": "EUR-Lex",
+    "url": "https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX:32016R0679"
+  },
+  {
+    "id": "EU-NIS2-2022/2555",
+    "name": "NIS2-Richtlinie (EU) 2022/2555",
+    "shortdesc": "EU-Richtlinie zur Netz- und Informationssicherheit.",
+    "category": "isms",
+    "categorylabel": "ISMS",
+    "relevance": "high",
+    "inkrafttreten": "16.01.2023",
+    "scope": "Cybersicherheit fuer wesentliche und wichtige Einrichtungen",
+    "source": "EUR-Lex",
+    "url": "https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX:32022L2555"
+  }
+]
